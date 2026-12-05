@@ -6,8 +6,8 @@
     "type": "offline"
   },
   "server": {
-    "ip": "shulkergiftmc.play.hosting",
-    "port": 75375,
+    "ip": "shulkermc.play.hosting",
+    "port": 61728,
     "version": "1.21.1"
   },
   "position": {
